@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: titleFrag('Thành công')}"></head>
+<body>
+<div th:replace="~{layout :: navbar}"></div>
+
+<main class="container my-4">
+  <div class="alert alert-success" role="alert" th:text="${success}">Thành công!</div>
+  <a class="btn btn-primary" th:href="@{/users/new}">Tạo thêm</a>
+  <a class="btn btn-outline-secondary" th:href="@{/}">Về trang chủ</a>
+</main>
+
+<div th:replace="~{layout :: footer}"></div>
+</body>
+</html>
